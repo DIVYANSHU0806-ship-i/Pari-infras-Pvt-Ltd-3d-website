@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><title>Pari Infra Pvt. Ltd.</title><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-high": "#222a3d", "on-secondary": "#003351", "error": "#ffb4ab", "outline-variant": "#534434", "surface-container": "#171f33", "on-primary-container": "#613b00", "secondary": "#93ccff", "surface-dim": "#0b1326", "primary-container": "#f59e0b", "inverse-primary": "#855300", "inverse-surface": "#dae2fd", "on-background": "#dae2fd", "on-primary": "#472a00", "tertiary-fixed": "#6ffbbe", "secondary-container": "#3198dc", "on-primary-fixed-variant": "#653e00", "surface-container-low": "#131b2e", "surface": "#0b1326", "on-secondary-fixed-variant": "#004b73", "surface-container-highest": "#2d3449", "on-surface-variant": "#d8c3ad", "surface-bright": "#31394d", "tertiary": "#56e5a9", "tertiary-container": "#30c88f", "surface-tint": "#ffb95f", "on-tertiary-container": "#004e34", "inverse-on-surface": "#283044", "on-primary-fixed": "#2a1700", "on-error": "#690005", "surface-container-lowest": "#060e20", "on-error-container": "#ffdad6", "primary-fixed-dim": "#ffb95f", "on-tertiary-fixed-variant": "#005236", "on-tertiary": "#003824", "secondary-fixed-dim": "#93ccff", "on-secondary-fixed": "#001d31", "secondary-fixed": "#cce5ff", "primary-fixed": "#ffddb8", "on-secondary-container": "#002c47", "outline": "#a08e7a", "tertiary-fixed-dim": "#4edea3", "background": "#0b1326", "error-container": "#93000a", "surface-variant": "#2d3449", "on-surface": "#dae2fd", "on-tertiary-fixed": "#002113", "primary": "#ffc174" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-xl": "2rem", "space-sm": "0.75rem", "space-4xl": "6rem", "space-3xl": "4rem", "grid-gutter-desktop": "1.5rem", "space-2xl": "3rem", "space-md": "1rem", "space-xs": "0.5rem", "grid-gutter-mobile": "1rem", "space-2xs": "0.25rem", "container-max": "80rem", "space-lg": "1.5rem" }, fontFamily: { "body-md": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "metric-counter": ["JetBrains Mono"], "display-hero": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-mono-sm": ["JetBrains Mono"], "label-mono-lg": ["JetBrains Mono"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "body-lg": ["Inter"], "display-hero-mobile": ["Plus Jakarta Sans"] }, fontSize: { "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "metric-counter": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.04em", "fontWeight": "700" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "label-mono-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }], "label-mono-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "700" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#0b1326;color:#dae2fd;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.5)]"><div class="h-16 px-grid-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0"><div class="w-9 h-9 rounded bg-surface-container-high flex items-center justify-center flex-shrink-0 text-primary"><span class="material-symbols-outlined text-[20px]">precision_manufacturing</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-2xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Pari Infra Pvt. Ltd.</span><span class="material-symbols-outlined text-tertiary text-[16px]" title="Verified Contractor">verified</span></div><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider truncate">EST. 2013 • RAJESH &amp; MUKESH SINGH</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><a class="h-11 px-space-sm bg-primary-container text-on-primary-container font-headline-sm text-body-sm font-semibold rounded flex items-center justify-center gap-1 active:opacity-90 shadow-[0_0_12px_rgba(245,158,11,0.25)]" data-path="quote-request" href="#"><span class="material-symbols-outlined text-[18px]">request_quote</span><span class="hidden xs:inline">Quote</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Top Ambient Telemetry Strip -->
+<div class="w-full px-grid-gutter-mobile py-space-xs bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-space-2xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse flex-shrink-0"></span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant truncate uppercase tracking-widest">INFRA-TELEMETRY // LIVE SYSTEM ONLINE</span>
+</div>
+<div class="flex items-center gap-space-2xs flex-shrink-0">
+<span class="font-label-mono-sm text-label-mono-sm text-primary">NOC-NORTH-2</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[14px]">sensors</span>
+</div>
+</div>
+<!-- Mode Switcher Pill Dock -->
+<div class="px-grid-gutter-mobile pt-space-md pb-space-sm w-full">
+<div class="bg-surface-container-lowest p-1 rounded-xl flex items-center shadow-lg relative">
+<button class="flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 bg-primary-container text-on-primary-container font-semibold shadow-md" id="tab-btn-auth" onclick="switchView('auth')">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>Secure Portal</span>
+</button>
+<button class="flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 text-on-surface-variant hover:text-on-surface" id="tab-btn-dash" onclick="switchView('dash')">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+<span>Civil Dashboard</span>
+<span class="w-2 h-2 rounded-full bg-tertiary ml-0.5"></span>
+</button>
+</div>
+</div>
+<!-- VIEW 1: AUTHENTICATION / ACCESS GATE -->
+<div class="flex flex-col w-full px-grid-gutter-mobile gap-space-lg" id="view-auth">
+<!-- Visual Framing Hero Banner -->
+<div class="w-full rounded-xl overflow-hidden relative shadow-xl bg-surface-container">
+<div class="w-full h-36 bg-cover bg-center" data-alt="Cinematic wide architectural shot of an illuminated expressway construction site at dusk with industrial cranes, safety amber illumination towers, and surveying laser levels in a deep twilight slate aesthetic" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByqVNiY-JF-9tEWpBtZi01h3PwGPPsdglfClYmmWr-08UFucZS4WwhrDxp3AeT2GBCiM8Tx-ci-kMxHjeUQMEOIy3HvmVsVP7uZvdPUuuaSCK-ENBBg5ux4NvN2nOgWWWCRimtIn2pfA6dHn4kE5IEAO2gfVvkbn7Pry5cv1UTmpsItEjaj6e5ouaNuGo6JshfEWtngFOqeYYP1XciC-2WwAP4rMzQ94IP7ejUSFmJbX_HDCPvMzJ_NQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/70 to-transparent flex flex-col justify-end p-space-md">
+<div class="flex items-center gap-space-2xs text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">shield</span>
+<span class="font-label-mono-sm text-label-mono-sm tracking-wider">SECURE CIVIL CLEARANCE</span>
+</div>
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold leading-tight">Contractor &amp; Client Gate</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Access real-time telemetry, chainage logs &amp; escrow certificates</p>
+</div>
+</div>
+<!-- Login / Sign Up Tabs & Form Container -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-2xl flex flex-col gap-space-md relative overflow-hidden">
+<!-- Top Decorative Technical Marker -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-2xs">
+<span class="text-primary font-label-mono-sm text-label-mono-sm font-semibold">GATE-ID: PR-2024</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="text-on-surface-variant font-label-mono-sm text-label-mono-sm">SSL 256-BIT</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary bg-surface-container-high px-2 py-0.5 rounded">STATUS: OK</span>
+</div>
+<!-- Segmented Auth Mode Switcher -->
+<div class="flex bg-surface-container-lowest p-1 rounded-lg">
+<button class="flex-1 py-2 rounded font-headline-sm text-body-sm font-semibold bg-surface-container text-primary transition-all" id="auth-subtab-login" onclick="toggleAuthMode('login')">Sign In</button>
+<button class="flex-1 py-2 rounded font-headline-sm text-body-sm font-medium text-on-surface-variant hover:text-on-surface transition-all" id="auth-subtab-signup" onclick="toggleAuthMode('signup')">New Onboarding</button>
+</div>
+<!-- Role Selector Carousel / Pill Group -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider flex items-center justify-between">
+<span>OPERATIONAL ROLE</span>
+<span class="text-primary font-bold" id="selected-role-name">CLIENT / INVESTOR</span>
+</label>
+<div class="grid grid-cols-3 gap-1.5">
+<button class="role-btn active-role py-2.5 px-2 rounded-lg bg-surface-container-high text-primary flex flex-col items-center gap-1 transition-all shadow-sm" onclick="selectRole('client', 'CLIENT / INVESTOR', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">assured_workload</span>
+<span class="font-label-mono-sm text-label-mono-sm tracking-tight text-center leading-none">Client / Investor</span>
+</button>
+<button class="role-btn py-2.5 px-2 rounded-lg bg-surface-container-lowest text-on-surface-variant flex flex-col items-center gap-1 transition-all" onclick="selectRole('engineer', 'SITE ENGINEER', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">engineering</span>
+<span class="font-label-mono-sm text-label-mono-sm tracking-tight text-center leading-none">Site Engineer</span>
+</button>
+<button class="role-btn py-2.5 px-2 rounded-lg bg-surface-container-lowest text-on-surface-variant flex flex-col items-center gap-1 transition-all" onclick="selectRole('contractor', 'SUBCONTRACTOR', this)" type="button">
+<span class="material-symbols-outlined text-[20px]">construction</span>
+<span class="font-label-mono-sm text-label-mono-sm tracking-tight text-center leading-none">Subcontractor</span>
+</button>
+</div>
+</div>
+<!-- Dynamic Auth Form -->
+<form class="flex flex-col gap-space-md" id="portal-form" novalidate="" onsubmit="handleAuthSubmit(event)">
+<!-- Full Name (Signup Only) -->
+<div class="hidden flex-col gap-1" id="field-fullname">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider" for="input-fullname">Full Legal Name</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px] pointer-events-none">badge</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm pl-10 pr-3 py-3 rounded focus:outline-none focus:bg-surface-container-high transition-all" id="input-fullname" placeholder="Er. Rajesh V. Sharma" type="text"/>
+</div>
+<span class="hidden font-label-mono-sm text-label-mono-sm text-error" id="error-fullname">Name is required (minimum 3 characters)</span>
+</div>
+<!-- Phone / ID (Signup Only) -->
+<div class="hidden flex-col gap-1" id="field-license">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider" for="input-license">License / Contractor Reg. No.</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px] pointer-events-none">pin</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm pl-10 pr-3 py-3 rounded focus:outline-none focus:bg-surface-container-high transition-all uppercase" id="input-license" placeholder="UP-PWD-CLASS-A-4481" type="text"/>
+</div>
+</div>
+<!-- Identity / Phone or Email -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider" for="input-identifier">Corporate Email or Phone</label>
+<span class="font-label-mono-sm text-label-mono-sm text-primary">OTP AVAILABLE</span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px] pointer-events-none">contact_mail</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm pl-10 pr-3 py-3 rounded focus:outline-none focus:bg-surface-container-high transition-all" id="input-identifier" placeholder="client@infra-corporation.com or +91 98765 43210" type="text"/>
+</div>
+<span class="hidden font-label-mono-sm text-label-mono-sm text-error" id="error-identifier">Please enter a valid work email or 10-digit mobile</span>
+</div>
+<!-- Access Key / Password -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider" for="input-password">Site Access Key / Password</label>
+<a class="font-label-mono-sm text-label-mono-sm text-primary hover:underline" href="javascript:void(0)" onclick="notifyAlert('Password reset PIN dispatched to verified registered mobile.')">Forgot Key?</a>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[20px] pointer-events-none">lock</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm pl-10 pr-10 py-3 rounded focus:outline-none focus:bg-surface-container-high transition-all" id="input-password" placeholder="••••••••••••" type="password"/>
+<button class="absolute right-3 text-on-surface-variant hover:text-on-surface" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined text-[20px]" id="pwd-icon">visibility</span>
+</button>
+</div>
+<span class="hidden font-label-mono-sm text-label-mono-sm text-error" id="error-password">Minimum 6 characters required</span>
+</div>
+<!-- Form Utilities Row -->
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded bg-surface-container-lowest accent-primary cursor-pointer" id="remember-me" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Remember device (30d)</span>
+</label>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="font-label-mono-sm text-label-mono-sm">GOV-GRADE</span>
+</div>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-3.5 px-space-md bg-primary-container text-on-primary-container font-headline-sm text-body-md font-bold rounded-lg shadow-lg hover:opacity-95 active:scale-[0.99] transition-all flex items-center justify-center gap-2 mt-2" id="submit-auth-btn" type="submit">
+<span class="material-symbols-outlined text-[20px]">vpn_key</span>
+<span id="auth-submit-label">Authorize Civil Clearance</span>
+</button>
+</form>
+<!-- Field Assistance Hint -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center gap-space-xs mt-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant min-w-0">
+          Field crew without login cards? Contact Central Dispatch Desk at <span class="text-primary font-mono">+91 522 849 1100</span>
+</p>
+</div>
+</div>
+<!-- Quick Credentials Demo Card -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span class="font-label-mono-sm text-label-mono-sm font-bold uppercase">Rapid Sandbox Preview</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">One-Tap Auth</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Experience instant bypass directly into Pari Infra's live telemetry dashboard.</p>
+<button class="w-full py-2.5 bg-surface-container-high text-on-surface rounded font-headline-sm text-body-sm font-semibold hover:bg-surface-bright flex items-center justify-center gap-2 transition-all" onclick="bypassToDashboard()" type="button">
+<span class="material-symbols-outlined text-tertiary text-[18px]">play_circle</span>
+<span>Launch Verified Live Session</span>
+</button>
+</div>
+</div>
+<!-- VIEW 2: AUTHENTICATED CIVIL DASHBOARD -->
+<div class="hidden flex flex-col w-full px-grid-gutter-mobile gap-space-lg" id="view-dash">
+<!-- Authenticated User Banner -->
+<div class="bg-surface-container rounded-xl p-space-md flex items-center justify-between shadow-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary flex-shrink-0 relative">
+<span class="material-symbols-outlined text-[26px]">manage_accounts</span>
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary absolute -top-0.5 -right-0.5 ring-2 ring-surface-container"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">Er. Sandeep Verma</span>
+<span class="material-symbols-outlined text-tertiary text-[16px]">verified</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary truncate">SENIOR CHIEF SURVEYOR // PWD-UP REG.</span>
+</div>
+</div>
+<button class="p-2 rounded bg-surface-container-lowest text-on-surface-variant hover:text-error transition-colors flex items-center justify-center" onclick="switchView('auth')" title="Sign Out">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</button>
+</div>
+<!-- Quick Director Escalation Direct Desk -->
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-xl flex flex-col gap-space-xs relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">priority_high</span>
+<span class="font-label-mono-sm text-label-mono-sm font-bold tracking-wider uppercase">DIRECT EXECUTIVE ACCESS</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary">EST. 2013</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Escalate Directly to Directors</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Immediate clearance on billing discrepancies, right-of-way hurdles, or structural compliance.</p>
+<div class="grid grid-cols-2 gap-2 mt-2">
+<button class="py-2.5 px-3 bg-surface-container text-on-surface rounded-lg flex items-center gap-2 hover:bg-surface-bright transition-all text-left" onclick="openEscalationModal('Rajesh Singh', 'Managing Director - Operations &amp; Finance')">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-xs flex-shrink-0">RS</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface truncate">Rajesh Singh</span>
+<span class="font-label-mono-sm text-[10px] text-primary truncate">Managing Director</span>
+</div>
+</button>
+<button class="py-2.5 px-3 bg-surface-container text-on-surface rounded-lg flex items-center gap-2 hover:bg-surface-bright transition-all text-left" onclick="openEscalationModal('Mukesh Singh', 'Technical Director - Civil Execution &amp; Fleet')">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-xs flex-shrink-0">MS</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface truncate">Mukesh Singh</span>
+<span class="font-label-mono-sm text-[10px] text-secondary truncate">Technical Director</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Section Heading: High Utility Telemetry Matrix -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-primary uppercase tracking-wider font-semibold">CIVIL SCALE METRICS</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">SYNC: 2M AGO</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold">Operational Telemetry</h2>
+</div>
+<!-- 4 Key Metrics Bento Grid -->
+<div class="grid grid-cols-2 gap-3">
+<!-- Metric 1: Active Projects -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">ACTIVE SITES</span>
+<span class="material-symbols-outlined text-primary text-[20px]">factory</span>
+</div>
+<div class="my-2">
+<span class="font-metric-counter text-metric-counter text-on-surface leading-none">08</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary block mt-1">ONGOING REGIONAL</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-label-mono-sm text-label-mono-sm">100% Manning</span>
+</div>
+</div>
+<!-- Metric 2: Concrete Volume -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">CONCRETE POURED</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">layers</span>
+</div>
+<div class="my-2">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-metric-counter text-on-surface leading-none">145,200</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant block mt-1">M³ HIGH-GRADE</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="font-label-mono-sm text-label-mono-sm">M40/M60 Certified</span>
+</div>
+</div>
+<!-- Metric 3: Road KM Completed -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">ROAD PAVED</span>
+<span class="material-symbols-outlined text-primary text-[20px]">alt_route</span>
+</div>
+<div class="my-2">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-metric-counter text-on-surface leading-none">482.4</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant block mt-1">LANE KILOMETERS</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[14px]">speed</span>
+<span class="font-label-mono-sm text-label-mono-sm">+14.2 km this mo.</span>
+</div>
+</div>
+<!-- Metric 4: On-Time Index -->
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col justify-between shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">ON-TIME INDEX</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">acute</span>
+</div>
+<div class="my-2">
+<span class="font-metric-counter text-metric-counter text-tertiary leading-none">98.7%</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant block mt-1">SLA COMPLIANCE</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span class="font-label-mono-sm text-label-mono-sm">Grade-A Execution</span>
+</div>
+</div>
+</div>
+<!-- Live Site Progress Tracker -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">satellite_alt</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Live Site Tracker</h3>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">2 PRIORITY WORKS</span>
+</div>
+<!-- Site 1: Varanasi Bypass Phase II -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-lg flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold bg-surface-container-high px-2 py-0.5 rounded">PKG-04 / NHAI</span>
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary">ROAD EXECUTION</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 truncate">Varanasi Bypass Phase II</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chainage KM 42+200 to 68+900 • Dual 4-Lane Rigid Pavement</p>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-metric-counter text-headline-md text-primary font-bold">84%</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">COMPLETED</span>
+</div>
+</div>
+<!-- Progress Track Bar -->
+<div class="w-full flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-lowest h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full transition-all duration-500" style="width: 84%"></div>
+</div>
+<div class="flex justify-between items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="flex items-center gap-1 text-primary font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+              Bituminous Paving active at CH 64+150
+            </span>
+<span>Target: Dec 2024</span>
+</div>
+</div>
+<!-- Inline Visual Site Badge -->
+<div class="w-full h-24 rounded-lg bg-cover bg-center relative overflow-hidden" data-alt="High quality telephoto perspective of modern asphalt paving equipment and sensor paver machines laying fresh bituminous asphalt on a sprawling highway under industrial night lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHZVhbLdJs6F0ySWBDsrV6mRT2E3oFjKq18_1-Bf8dw4jZ_yPvLhVsHthG0lO8oOlOAD6mqFPdegnCCOJKPd_V0AY7fuxH-05Zmdz8r9vMJMSuewn4F71VGDte6wToqIo6gxNUYDsW33rjUcg6bw_fGlfVlJ6HlqsQxkkdG6Et3HPsuf7Me6S_jG8c4IapTGzz_54it6K4duy1-jvQToFstXeW91k5ZtT40BMrbZhNMQCQPwFchmvjw')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/40 to-transparent flex items-end p-2.5 justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface">Fleet: 4 Wirtgen Pavers Deployed</span>
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary font-bold bg-surface-container/90 px-1.5 py-0.5 rounded">GPS SYNCED</span>
+</div>
+</div>
+</div>
+<!-- Site 2: Sector-62 IT Tower -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-lg flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-bold bg-surface-container-high px-2 py-0.5 rounded">COMM-B9 / NOIDA</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">COMMERCIAL COMPLEX</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 truncate">Sector-62 IT Tower</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">G+18 Floor Composite Steel Structure • 450,000 sq.ft Built-up</p>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-metric-counter text-headline-md text-secondary font-bold">62%</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">COMPLETED</span>
+</div>
+</div>
+<!-- Progress Track Bar -->
+<div class="w-full flex flex-col gap-1.5">
+<div class="w-full bg-surface-container-lowest h-2.5 rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full rounded-full transition-all duration-500" style="width: 62%"></div>
+</div>
+<div class="flex justify-between items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">architecture</span>
+              Curtain Wall &amp; Facade Erection: Level 12
+            </span>
+<span>Target: Mar 2025</span>
+</div>
+</div>
+<!-- Inline Visual Site Badge -->
+<div class="w-full h-24 rounded-lg bg-cover bg-center relative overflow-hidden" data-alt="Futuristic skyscraper under construction with architectural glass curtain wall panels, heavy yellow tower cranes, and structural steel beams against an evening skyline" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCFJInU0B4BBaBV5NCLwqsGKMwN3lSYvf6FeasokkGkbH2YlCrn68Sq95xXlEGsh2Not1L4yQFLRIlCehO2pPzzF4bhW4RhQNC25vqCMrs7h7i8yIS2O2S02rB8vPU6reJuXne65ZqxCnC6jrtotrTy6umZykUdiPi2k6XYMJ-3ex1azv0OGUdxacueetWgpOewhKlcOxToDeiFrNhqOyUGiTyjQQBpa-6x_0-abSPp_QWj3B-JRwGY8A')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/40 to-transparent flex items-end p-2.5 justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface">Tower Cranes: 3 Liebhert 280-EC</span>
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary font-bold bg-surface-container/90 px-1.5 py-0.5 rounded">SAFETY ZERO-INCIDENT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Verified Inspections & Audit Logs -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Verified Quality Audits</h3>
+</div>
+<button class="font-label-mono-sm text-label-mono-sm text-primary hover:underline" onclick="notifyAlert('Fetching complete encrypted 2024 Audit Manifest...')">View All (42)</button>
+</div>
+<!-- Audit Items Stack -->
+<div class="bg-surface-container rounded-xl divide-y divide-transparent overflow-hidden shadow-md flex flex-col gap-2 p-space-sm">
+<!-- Audit Item 1 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-9 h-9 rounded bg-surface-container-high text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">science</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface truncate">28-Day Concrete Cube Compressive Strength</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">Batch #4881 // Grade M45 (Pass 51.4 MPa)</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary font-bold">PASSED</span>
+<span class="font-label-mono-sm text-[10px] text-on-surface-variant">TODAY 11:20 AM</span>
+</div>
+</div>
+<!-- Audit Item 2 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-9 h-9 rounded bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">straighten</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface truncate">Laser Profile Roughness Test (IRI Index)</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">NHAI Highway Survey Section 61 // 1.48 mm/m</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">COMPLIANT</span>
+<span class="font-label-mono-sm text-[10px] text-on-surface-variant">YESTERDAY</span>
+</div>
+</div>
+<!-- Audit Item 3 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-9 h-9 rounded bg-surface-container-high text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">health_and_safety</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface truncate">High-Altitude Crane Harness Rigging Audit</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">Tower 1 &amp; 2 • OSHA &amp; ISO 45001 Re-Certification</span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary font-bold">APPROVED</span>
+<span class="font-label-mono-sm text-[10px] text-on-surface-variant">14 OCT 2024</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Telemetry Geo-Coordinates Marker Card -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-lg flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-primary uppercase tracking-wider font-semibold">SATELLITE BASE STATION</span>
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<p class="font-headline-sm text-body-md text-on-surface font-semibold">Central UP Logistics &amp; Fleet Command</p>
+<div class="w-full h-32 rounded-lg bg-cover bg-center relative mt-1 overflow-hidden" data-location="Varanasi, Uttar Pradesh, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdyIHuwx7Q682rM6S6q1XIVgUHLF32SNGqHsSHylYRfRFplOFwdwGXVsboBFeQU1wWq6Dkp6-A73dlKFpVEs-ZhpSTUgJ2gxH_7wos_tNfetq6SUhDxamWk7zuI33YxWl1eZyFFJrzPQFH5RABJST-UK7pu2vxHfMF_GY8TV8F1YzVsyrLa_pYqAe4fDaNby9eHZBaRRm4goGdzmNBpxWRQG1sQxa7G-GDW-127qBagbV1P0wJdpu3rg')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent flex items-end p-space-sm justify-between">
+<div class="flex flex-col">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-bold">LAT: 25.3176° N, LONG: 82.9739° E</span>
+<span class="font-label-mono-sm text-[10px] text-on-surface-variant">Base Yard 01 • Heavy Equipment Hub</span>
+</div>
+<span class="material-symbols-outlined text-primary text-[22px]">radar</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Direct Escalation Modal Popup -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-grid-gutter-mobile bg-surface-container-lowest/80 backdrop-blur-sm" id="escalation-modal">
+<div class="bg-surface-container w-full max-w-sm rounded-xl p-space-lg shadow-2xl flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-mono-sm text-label-mono-sm text-primary uppercase tracking-wider">EXECUTIVE HOTLINE</span>
+<h3 class="font-headline-md text-headline-sm text-on-surface font-bold" id="modal-director-name">Rajesh Singh</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="modal-director-role">Managing Director</p>
+</div>
+<button class="p-1 rounded bg-surface-container-high text-on-surface-variant hover:text-on-surface" onclick="closeEscalationModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase" for="escalation-notes">Incident or Matter Summary</label>
+<textarea class="w-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm p-3 rounded focus:outline-none focus:bg-surface-container-high" id="escalation-notes" placeholder="Enter chainage station, site reference, or urgency details..." rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-2">
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded-lg font-headline-sm text-body-sm font-bold flex items-center justify-center gap-2 hover:opacity-95 shadow-md" onclick="confirmEscalation('priority-call')">
+<span class="material-symbols-outlined text-[18px]">phone_in_talk</span>
+<span>Dispatch Direct Call Patch</span>
+</button>
+<button class="w-full py-2.5 bg-surface-container-high text-on-surface rounded-lg font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-surface-bright" onclick="confirmEscalation('priority-sms')">
+<span class="material-symbols-outlined text-[18px]">emergency_share</span>
+<span>Broadcast High-Priority Brief</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Toast Notification Overlay -->
+<div class="hidden fixed bottom-24 left-4 right-4 z-50 max-w-sm mx-auto bg-surface-container-high text-on-surface p-space-sm rounded-lg shadow-2xl flex items-center gap-space-xs transition-all duration-300" id="toast-notify">
+<span class="material-symbols-outlined text-primary text-[20px]" id="toast-icon">info</span>
+<span class="font-body-sm text-body-sm min-w-0" id="toast-msg">Operation successful</span>
+</div>
+</div>
+<script>
+  let currentAuthMode = 'login';
+  let currentRole = 'CLIENT / INVESTOR';
+
+  function switchView(target) {
+    const authView = document.getElementById('view-auth');
+    const dashView = document.getElementById('view-dash');
+    const tabAuth = document.getElementById('tab-btn-auth');
+    const tabDash = document.getElementById('tab-btn-dash');
+
+    if (target === 'auth') {
+      authView.classList.remove('hidden');
+      dashView.classList.add('hidden');
+      tabAuth.className = 'flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 bg-primary-container text-on-primary-container font-semibold shadow-md';
+      tabDash.className = 'flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 text-on-surface-variant hover:text-on-surface';
+    } else {
+      authView.classList.add('hidden');
+      dashView.classList.remove('hidden');
+      tabDash.className = 'flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 bg-primary-container text-on-primary-container font-semibold shadow-md';
+      tabAuth.className = 'flex-1 py-2.5 px-3 rounded-lg flex items-center justify-center gap-1.5 font-headline-sm text-body-sm transition-all duration-200 text-on-surface-variant hover:text-on-surface';
+    }
+  }
+
+  function toggleAuthMode(mode) {
+    currentAuthMode = mode;
+    const loginTab = document.getElementById('auth-subtab-login');
+    const signupTab = document.getElementById('auth-subtab-signup');
+    const nameField = document.getElementById('field-fullname');
+    const licField = document.getElementById('field-license');
+    const submitLabel = document.getElementById('auth-submit-label');
+
+    if (mode === 'login') {
+      loginTab.className = 'flex-1 py-2 rounded font-headline-sm text-body-sm font-semibold bg-surface-container text-primary transition-all';
+      signupTab.className = 'flex-1 py-2 rounded font-headline-sm text-body-sm font-medium text-on-surface-variant hover:text-on-surface transition-all';
+      nameField.classList.add('hidden');
+      licField.classList.add('hidden');
+      submitLabel.innerText = 'Authorize Civil Clearance';
+    } else {
+      signupTab.className = 'flex-1 py-2 rounded font-headline-sm text-body-sm font-semibold bg-surface-container text-primary transition-all';
+      loginTab.className = 'flex-1 py-2 rounded font-headline-sm text-body-sm font-medium text-on-surface-variant hover:text-on-surface transition-all';
+      nameField.classList.remove('hidden');
+      licField.classList.remove('hidden');
+      submitLabel.innerText = 'Submit Credential Onboarding';
+    }
+  }
+
+  function selectRole(key, label, btnElement) {
+    currentRole = label;
+    document.getElementById('selected-role-name').innerText = label;
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.className = 'role-btn py-2.5 px-2 rounded-lg bg-surface-container-lowest text-on-surface-variant flex flex-col items-center gap-1 transition-all';
+    });
+    btnElement.className = 'role-btn active-role py-2.5 px-2 rounded-lg bg-surface-container-high text-primary flex flex-col items-center gap-1 transition-all shadow-sm';
+  }
+
+  function togglePasswordVisibility() {
+    const pwdInput = document.getElementById('input-password');
+    const icon = document.getElementById('pwd-icon');
+    if (pwdInput.type === 'password') {
+      pwdInput.type = 'text';
+      icon.innerText = 'visibility_off';
+    } else {
+      pwdInput.type = 'password';
+      icon.innerText = 'visibility';
+    }
+  }
+
+  function handleAuthSubmit(e) {
+    e.preventDefault();
+    let valid = true;
+    const identifier = document.getElementById('input-identifier').value.trim();
+    const password = document.getElementById('input-password').value;
+    const errorIdentifier = document.getElementById('error-identifier');
+    const errorPassword = document.getElementById('error-password');
+
+    // Email or Phone check
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const phoneRegex = /^(\+91[\-\s]?)?[0]?(91)?[6789]\d{9}$/;
+    if (!identifier || (!emailRegex.test(identifier) && !phoneRegex.test(identifier))) {
+      errorIdentifier.classList.remove('hidden');
+      valid = false;
+    } else {
+      errorIdentifier.classList.add('hidden');
+    }
+
+    // Password length
+    if (!password || password.length < 6) {
+      errorPassword.classList.remove('hidden');
+      valid = false;
+    } else {
+      errorPassword.classList.add('hidden');
+    }
+
+    if (currentAuthMode === 'signup') {
+      const name = document.getElementById('input-fullname').value.trim();
+      const errorName = document.getElementById('error-fullname');
+      if (!name || name.length < 3) {
+        errorName.classList.remove('hidden');
+        valid = false;
+      } else {
+        errorName.classList.add('hidden');
+      }
+    }
+
+    if (valid) {
+      const actionMsg = currentAuthMode === 'login' 
+        ? `Access Granted! Welcome to ${currentRole} Console.` 
+        : 'Onboarding application transmitted for Site Verification.';
+      notifyAlert(actionMsg, 'verified');
+      setTimeout(() => {
+        switchView('dash');
+      }, 700);
+    }
+  }
+
+  function bypassToDashboard() {
+    notifyAlert('Preview Clearance Granted: Sandeep Verma (Senior Surveyor)', 'bolt');
+    switchView('dash');
+  }
+
+  function openEscalationModal(name, role) {
+    document.getElementById('modal-director-name').innerText = name;
+    document.getElementById('modal-director-role').innerText = role;
+    document.getElementById('escalation-modal').classList.remove('hidden');
+  }
+
+  function closeEscalationModal() {
+    document.getElementById('escalation-modal').classList.add('hidden');
+    document.getElementById('escalation-notes').value = '';
+  }
+
+  function confirmEscalation(type) {
+    const director = document.getElementById('modal-director-name').innerText;
+    closeEscalationModal();
+    if (type === 'priority-call') {
+      notifyAlert(`Direct secure hotline dialing ${director}...`, 'call');
+    } else {
+      notifyAlert(`High-priority incident alert dispatched to ${director}.`, 'check_circle');
+    }
+  }
+
+  function notifyAlert(msg, iconName = 'info') {
+    const toast = document.getElementById('toast-notify');
+    const toastMsg = document.getElementById('toast-msg');
+    const toastIcon = document.getElementById('toast-icon');
+    toastMsg.innerText = msg;
+    toastIcon.innerText = iconName;
+    toast.classList.remove('hidden');
+    clearTimeout(window._toastTimeout);
+    window._toastTimeout = setTimeout(() => {
+      toast.classList.add('hidden');
+    }, 3200);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-low/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.6)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">domain</span><span class="font-label-mono-sm text-label-mono-sm tracking-normal">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="projects" href="#"><span class="material-symbols-outlined text-[22px]">engineering</span><span class="font-label-mono-sm text-label-mono-sm tracking-normal">Projects</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="timeline" href="#"><span class="material-symbols-outlined text-[22px]">conversion_path</span><span class="font-label-mono-sm text-label-mono-sm tracking-normal">Timeline</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 transition-colors text-primary font-semibold" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px]">analytics</span><span class="font-label-mono-sm text-label-mono-sm tracking-normal">Dashboard</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="login" href="#"><span class="material-symbols-outlined text-[22px]">lock</span><span class="font-label-mono-sm text-label-mono-sm tracking-normal">Login</span></a></div></nav></body></html>
